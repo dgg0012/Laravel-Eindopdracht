@@ -14,7 +14,6 @@ return new class extends Migration
             $table->text('description')->nullable();
             $table->date('release_date')->nullable();
             $table->string('director')->nullable();
-            $table->string('genre')->nullable();
             $table->timestamps();
         });
     }
